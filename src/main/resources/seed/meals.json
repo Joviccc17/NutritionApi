@@ -1,0 +1,2669 @@
+[
+  {
+    "name": "Oatmeal with Banana",
+    "description": "Warm oatmeal with banana pieces.",
+    "instructions": "Cook the oats in milk, add sliced banana.",
+    "totalCalories": 320,
+    "totalProtein": 10,
+    "totalCarbs": 55,
+    "totalFat": 7,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Oats",
+        "quantityG": 50
+      },
+      {
+        "name": "Banana",
+        "quantityG": 100
+      },
+      {
+        "name": "Semi-Skimmed Milk",
+        "quantityG": 150
+      }
+    ]
+  },
+  {
+    "name": "Greek Yogurt with Honey and Walnuts",
+    "description": "Creamy Greek yogurt with honey and walnuts.",
+    "instructions": "Drizzle the yogurt with honey and sprinkle with finely crushed walnuts.",
+    "totalCalories": 280,
+    "totalProtein": 15,
+    "totalCarbs": 25,
+    "totalFat": 12,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "VEGETARIAN",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Greek Yogurt",
+        "quantityG": 200
+      },
+      {
+        "name": "Honey",
+        "quantityG": 15
+      },
+      {
+        "name": "Walnuts",
+        "quantityG": 20
+      }
+    ]
+  },
+  {
+    "name": "Omelet with Spinach and Cheese",
+    "description": "Fluffy omelet with sautéed spinach and cheese.",
+    "instructions": "Whisk the eggs, fry while stirring, add spinach and grated cheese.",
+    "totalCalories": 350,
+    "totalProtein": 24,
+    "totalCarbs": 4,
+    "totalFat": 26,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "VEGETARIAN",
+      "KETO"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantityG": 150
+      },
+      {
+        "name": "Spinach",
+        "quantityG": 50
+      },
+      {
+        "name": "Gouda Cheese",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Avocado Toast with Egg",
+    "description": "Whole wheat toast with avocado spread and a boiled egg.",
+    "instructions": "Mash the avocado onto the toast, add sliced boiled egg.",
+    "totalCalories": 420,
+    "totalProtein": 18,
+    "totalCarbs": 32,
+    "totalFat": 24,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 60
+      },
+      {
+        "name": "Avocado",
+        "quantityG": 70
+      },
+      {
+        "name": "Boiled Egg",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Protein Smoothie with Berries",
+    "description": "Refreshing smoothie rich in protein.",
+    "instructions": "Blend all ingredients until smooth.",
+    "totalCalories": 260,
+    "totalProtein": 22,
+    "totalCarbs": 30,
+    "totalFat": 4,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "HIGH_PROTEIN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Greek Yogurt",
+        "quantityG": 150
+      },
+      {
+        "name": "Blueberry",
+        "quantityG": 80
+      },
+      {
+        "name": "Protein Powder",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Pancakes with Jam",
+    "description": "Classic pancakes spread with jam.",
+    "instructions": "Fry the pancakes and spread with jam.",
+    "totalCalories": 480,
+    "totalProtein": 10,
+    "totalCarbs": 68,
+    "totalFat": 16,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Pancakes",
+        "quantityG": 200
+      },
+      {
+        "name": "Jam",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Muesli with Fresh Fruit",
+    "description": "Muesli with milk and fresh apple.",
+    "instructions": "Mix the muesli with milk, add sliced apple.",
+    "totalCalories": 380,
+    "totalProtein": 9,
+    "totalCarbs": 64,
+    "totalFat": 9,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Muesli",
+        "quantityG": 60
+      },
+      {
+        "name": "Apple",
+        "quantityG": 100
+      },
+      {
+        "name": "Semi-Skimmed Milk",
+        "quantityG": 150
+      }
+    ]
+  },
+  {
+    "name": "Scrambled Eggs with Turkey",
+    "description": "Scrambled eggs with pieces of turkey ham.",
+    "instructions": "Whisk the eggs, fry with sliced ham.",
+    "totalCalories": 300,
+    "totalProtein": 26,
+    "totalCarbs": 3,
+    "totalFat": 20,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantityG": 150
+      },
+      {
+        "name": "Turkey Ham",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Chia Pudding with Mango",
+    "description": "Overnight chia pudding with mango.",
+    "instructions": "Soak the chia seeds in plant-based milk overnight, add mango.",
+    "totalCalories": 260,
+    "totalProtein": 8,
+    "totalCarbs": 36,
+    "totalFat": 9,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Chia Seeds",
+        "quantityG": 30
+      },
+      {
+        "name": "Soy Milk",
+        "quantityG": 200
+      },
+      {
+        "name": "Mango",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Bread with Peanut Butter and Banana",
+    "description": "Simple energizing breakfast.",
+    "instructions": "Spread the bread with peanut butter, add banana slices.",
+    "totalCalories": 430,
+    "totalProtein": 14,
+    "totalCarbs": 52,
+    "totalFat": 18,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 60
+      },
+      {
+        "name": "Peanut Butter",
+        "quantityG": 30
+      },
+      {
+        "name": "Banana",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Curd Cheese with Tomato and Whole Wheat Bread",
+    "description": "Light protein breakfast.",
+    "instructions": "Serve the curd cheese with sliced tomato and bread.",
+    "totalCalories": 300,
+    "totalProtein": 20,
+    "totalCarbs": 30,
+    "totalFat": 8,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Low-Fat Curd Cheese",
+        "quantityG": 150
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 80
+      },
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Breakfast Burrito",
+    "description": "Tortilla filled with eggs, cheese and beans.",
+    "instructions": "Fill the tortilla with scrambled eggs, cheese and beans, then roll it up.",
+    "totalCalories": 620,
+    "totalProtein": 28,
+    "totalCarbs": 60,
+    "totalFat": 28,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Wheat Tortilla",
+        "quantityG": 90
+      },
+      {
+        "name": "Eggs",
+        "quantityG": 100
+      },
+      {
+        "name": "Gouda Cheese",
+        "quantityG": 30
+      },
+      {
+        "name": "Cooked Black Beans",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Oatmeal with Peanut Butter and Chocolate",
+    "description": "Rich and energizing oatmeal.",
+    "instructions": "Cook the oatmeal, stir in peanut butter and grated chocolate.",
+    "totalCalories": 560,
+    "totalProtein": 15,
+    "totalCarbs": 70,
+    "totalFat": 22,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Oats",
+        "quantityG": 70
+      },
+      {
+        "name": "Peanut Butter",
+        "quantityG": 20
+      },
+      {
+        "name": "Milk Chocolate",
+        "quantityG": 15
+      },
+      {
+        "name": "Whole Milk",
+        "quantityG": 150
+      }
+    ]
+  },
+  {
+    "name": "Fruit Salad with Yogurt",
+    "description": "Fresh fruit salad with plain yogurt.",
+    "instructions": "Slice the fruit, drizzle with yogurt.",
+    "totalCalories": 220,
+    "totalProtein": 7,
+    "totalCarbs": 42,
+    "totalFat": 3,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Apple",
+        "quantityG": 80
+      },
+      {
+        "name": "Banana",
+        "quantityG": 80
+      },
+      {
+        "name": "Grapes",
+        "quantityG": 60
+      },
+      {
+        "name": "Plain Yogurt",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Ham and Cheese Sandwich",
+    "description": "Classic sandwich for a quick breakfast.",
+    "instructions": "Layer the ham and cheese between slices of bread.",
+    "totalCalories": 400,
+    "totalProtein": 22,
+    "totalCarbs": 38,
+    "totalFat": 17,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "White Bread",
+        "quantityG": 70
+      },
+      {
+        "name": "Turkey Ham",
+        "quantityG": 40
+      },
+      {
+        "name": "Edam Cheese",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Protein Pancakes",
+    "description": "Pancakes with added egg whites for more protein.",
+    "instructions": "Mix the ingredients and fry small pancakes.",
+    "totalCalories": 350,
+    "totalProtein": 28,
+    "totalCarbs": 32,
+    "totalFat": 10,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "HIGH_PROTEIN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Egg White",
+        "quantityG": 100
+      },
+      {
+        "name": "Oats",
+        "quantityG": 40
+      },
+      {
+        "name": "Banana",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Keto Breakfast with Bacon and Eggs",
+    "description": "Breakfast rich in fats and protein, low in carbohydrates.",
+    "instructions": "Fry the bacon and eggs, serve with avocado.",
+    "totalCalories": 520,
+    "totalProtein": 26,
+    "totalCarbs": 3,
+    "totalFat": 44,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "KETO",
+      "LOW_CARB"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantityG": 150
+      },
+      {
+        "name": "Bacon",
+        "quantityG": 40
+      },
+      {
+        "name": "Avocado",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Rice Pudding with Cinnamon",
+    "description": "Sweet rice cooked in milk.",
+    "instructions": "Cook the rice in milk until soft, season with cinnamon and honey.",
+    "totalCalories": 340,
+    "totalProtein": 9,
+    "totalCarbs": 58,
+    "totalFat": 8,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked White Rice",
+        "quantityG": 150
+      },
+      {
+        "name": "Whole Milk",
+        "quantityG": 150
+      },
+      {
+        "name": "Honey",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Toast with Fresh Cheese and Tomato",
+    "description": "Light and quick breakfast.",
+    "instructions": "Spread the toast with fresh cheese, add tomato slices.",
+    "totalCalories": 260,
+    "totalProtein": 16,
+    "totalCarbs": 28,
+    "totalFat": 8,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 50
+      },
+      {
+        "name": "Fresh Cheese",
+        "quantityG": 60
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Big Brunch Plate",
+    "description": "Hearty breakfast for an active day.",
+    "instructions": "Serve the eggs, bacon, bread and avocado together on a plate.",
+    "totalCalories": 700,
+    "totalProtein": 34,
+    "totalCarbs": 55,
+    "totalFat": 38,
+    "mealTimes": [
+      "BREAKFAST"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantityG": 100
+      },
+      {
+        "name": "Bacon",
+        "quantityG": 30
+      },
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 60
+      },
+      {
+        "name": "Avocado",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Chicken with Rice and Vegetables",
+    "description": "Chicken breast with rice and cooked vegetables.",
+    "instructions": "Fry the chicken, serve with cooked rice and broccoli.",
+    "totalCalories": 480,
+    "totalProtein": 38,
+    "totalCarbs": 52,
+    "totalFat": 10,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 150
+      },
+      {
+        "name": "Cooked White Rice",
+        "quantityG": 150
+      },
+      {
+        "name": "Broccoli",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Salmon with Sweet Potato",
+    "description": "Baked salmon with roasted sweet potato.",
+    "instructions": "Bake the salmon and sweet potato in the oven, serve with asparagus.",
+    "totalCalories": 560,
+    "totalProtein": 34,
+    "totalCarbs": 40,
+    "totalFat": 26,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon",
+        "quantityG": 150
+      },
+      {
+        "name": "Sweet Potato",
+        "quantityG": 150
+      },
+      {
+        "name": "Asparagus",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Chicken and Avocado Salad",
+    "description": "Refreshing salad rich in protein.",
+    "instructions": "Mix sliced chicken, lettuce and avocado.",
+    "totalCalories": 420,
+    "totalProtein": 36,
+    "totalCarbs": 18,
+    "totalFat": 22,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "HIGH_PROTEIN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 130
+      },
+      {
+        "name": "Lettuce",
+        "quantityG": 60
+      },
+      {
+        "name": "Avocado",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Pasta Bolognese",
+    "description": "Classic pasta with meat sauce.",
+    "instructions": "Cook the pasta, top with bolognese sauce and parmesan.",
+    "totalCalories": 650,
+    "totalProtein": 30,
+    "totalCarbs": 72,
+    "totalFat": 24,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Pasta",
+        "quantityG": 200
+      },
+      {
+        "name": "Bolognese Sauce",
+        "quantityG": 150
+      },
+      {
+        "name": "Parmesan",
+        "quantityG": 15
+      }
+    ]
+  },
+  {
+    "name": "Chickpea Curry with Rice",
+    "description": "Plant-based curry with chickpeas.",
+    "instructions": "Cook the chickpeas in tomato sauce with spices, serve with rice.",
+    "totalCalories": 520,
+    "totalProtein": 18,
+    "totalCarbs": 80,
+    "totalFat": 12,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Chickpeas",
+        "quantityG": 180
+      },
+      {
+        "name": "Cooked White Rice",
+        "quantityG": 150
+      },
+      {
+        "name": "Tomato Sauce",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Bean Stew with Bread",
+    "description": "Warm bean stew with root vegetables.",
+    "instructions": "Cook the beans with carrot and spices, serve with bread.",
+    "totalCalories": 400,
+    "totalProtein": 16,
+    "totalCarbs": 58,
+    "totalFat": 10,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked White Beans",
+        "quantityG": 200
+      },
+      {
+        "name": "Carrot",
+        "quantityG": 50
+      },
+      {
+        "name": "White Bread",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Steak with Potatoes",
+    "description": "Beef steak with roasted potatoes.",
+    "instructions": "Fry the steak, serve with potatoes and green beans.",
+    "totalCalories": 620,
+    "totalProtein": 42,
+    "totalCarbs": 45,
+    "totalFat": 28,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Beef Steak",
+        "quantityG": 150
+      },
+      {
+        "name": "Boiled Potato",
+        "quantityG": 200
+      },
+      {
+        "name": "Green Beans",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Tuna Salad with Chickpeas",
+    "description": "Salad rich in protein and fiber.",
+    "instructions": "Mix the tuna, chickpeas and tomato.",
+    "totalCalories": 380,
+    "totalProtein": 32,
+    "totalCarbs": 28,
+    "totalFat": 14,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "HIGH_PROTEIN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Tuna",
+        "quantityG": 100
+      },
+      {
+        "name": "Cooked Chickpeas",
+        "quantityG": 100
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Quinoa Bowl with Vegetables",
+    "description": "Quinoa bowl with vegetables and chickpeas.",
+    "instructions": "Mix cooked quinoa, chickpeas and bell pepper.",
+    "totalCalories": 450,
+    "totalProtein": 16,
+    "totalCarbs": 62,
+    "totalFat": 14,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Quinoa",
+        "quantityG": 180
+      },
+      {
+        "name": "Cooked Chickpeas",
+        "quantityG": 80
+      },
+      {
+        "name": "Red Bell Pepper",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Chicken Sandwich with Vegetables",
+    "description": "Sandwich with chicken breast and fresh vegetables.",
+    "instructions": "Layer the chicken and lettuce between slices of bread.",
+    "totalCalories": 480,
+    "totalProtein": 32,
+    "totalCarbs": 48,
+    "totalFat": 16,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 120
+      },
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 70
+      },
+      {
+        "name": "Lettuce",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Fish Fillet with Couscous",
+    "description": "Cooked cod with couscous and zucchini.",
+    "instructions": "Steam the cod, serve with couscous and zucchini.",
+    "totalCalories": 500,
+    "totalProtein": 30,
+    "totalCarbs": 50,
+    "totalFat": 18,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cod",
+        "quantityG": 150
+      },
+      {
+        "name": "Cooked Couscous",
+        "quantityG": 150
+      },
+      {
+        "name": "Zucchini",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Turkey Wrap",
+    "description": "Wrap with turkey and fresh vegetables.",
+    "instructions": "Wrap the turkey and lettuce in a tortilla.",
+    "totalCalories": 430,
+    "totalProtein": 30,
+    "totalCarbs": 42,
+    "totalFat": 14,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Turkey Fillet",
+        "quantityG": 120
+      },
+      {
+        "name": "Wheat Tortilla",
+        "quantityG": 60
+      },
+      {
+        "name": "Lettuce",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Vegetarian Moussaka",
+    "description": "Moussaka with eggplant and potato.",
+    "instructions": "Layer the eggplant and potato, bake with cheese on top.",
+    "totalCalories": 480,
+    "totalProtein": 16,
+    "totalCarbs": 48,
+    "totalFat": 22,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggplant",
+        "quantityG": 200
+      },
+      {
+        "name": "Boiled Potato",
+        "quantityG": 150
+      },
+      {
+        "name": "Gouda Cheese",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Chicken with Quinoa and Vegetables",
+    "description": "A balanced meal with quinoa.",
+    "instructions": "Serve the chicken with cooked quinoa and broccoli.",
+    "totalCalories": 460,
+    "totalProtein": 38,
+    "totalCarbs": 42,
+    "totalFat": 14,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 150
+      },
+      {
+        "name": "Cooked Quinoa",
+        "quantityG": 120
+      },
+      {
+        "name": "Broccoli",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Pasta with Tuna",
+    "description": "Pasta with tuna and tomato.",
+    "instructions": "Mix cooked pasta with tuna and tomato.",
+    "totalCalories": 560,
+    "totalProtein": 32,
+    "totalCarbs": 68,
+    "totalFat": 16,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Pasta",
+        "quantityG": 200
+      },
+      {
+        "name": "Tuna",
+        "quantityG": 100
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Falafel Plate with Hummus",
+    "description": "Falafel with hummus and salad.",
+    "instructions": "Serve the falafel with hummus and fresh salad.",
+    "totalCalories": 500,
+    "totalProtein": 16,
+    "totalCarbs": 60,
+    "totalFat": 20,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Roasted Chickpeas",
+        "quantityG": 100
+      },
+      {
+        "name": "Hummus",
+        "quantityG": 60
+      },
+      {
+        "name": "Lettuce",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Chicken Keto Plate",
+    "description": "Chicken with vegetables, no carbohydrates.",
+    "instructions": "Fry the chicken in olive oil, serve with broccoli.",
+    "totalCalories": 480,
+    "totalProtein": 40,
+    "totalCarbs": 8,
+    "totalFat": 32,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "KETO",
+      "LOW_CARB"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 180
+      },
+      {
+        "name": "Broccoli",
+        "quantityG": 100
+      },
+      {
+        "name": "Olive Oil",
+        "quantityG": 15
+      }
+    ]
+  },
+  {
+    "name": "Lamb Stew with Polenta",
+    "description": "Thick lamb stew with polenta.",
+    "instructions": "Cook the lamb with carrot, serve with polenta.",
+    "totalCalories": 700,
+    "totalProtein": 38,
+    "totalCarbs": 55,
+    "totalFat": 32,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Lamb",
+        "quantityG": 150
+      },
+      {
+        "name": "Cooked Polenta",
+        "quantityG": 200
+      },
+      {
+        "name": "Carrot",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Salmon Salad with Quinoa",
+    "description": "Salad with baked salmon and quinoa.",
+    "instructions": "Mix the salmon, quinoa and lettuce.",
+    "totalCalories": 520,
+    "totalProtein": 30,
+    "totalCarbs": 42,
+    "totalFat": 22,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon",
+        "quantityG": 120
+      },
+      {
+        "name": "Cooked Quinoa",
+        "quantityG": 100
+      },
+      {
+        "name": "Lettuce",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Big Meat Plate for Mass Gain",
+    "description": "A hearty, high-calorie meal.",
+    "instructions": "Serve the steak with rice and cheese.",
+    "totalCalories": 820,
+    "totalProtein": 48,
+    "totalCarbs": 60,
+    "totalFat": 40,
+    "mealTimes": [
+      "LUNCH"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Beef Steak",
+        "quantityG": 200
+      },
+      {
+        "name": "Cooked White Rice",
+        "quantityG": 200
+      },
+      {
+        "name": "Gouda Cheese",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Roasted Chicken with Vegetables",
+    "description": "Light roasted chicken with summer vegetables.",
+    "instructions": "Bake the chicken with zucchini and bell pepper in the oven.",
+    "totalCalories": 420,
+    "totalProtein": 36,
+    "totalCarbs": 20,
+    "totalFat": 20,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 150
+      },
+      {
+        "name": "Zucchini",
+        "quantityG": 100
+      },
+      {
+        "name": "Red Bell Pepper",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Fish Fillet with Broccoli",
+    "description": "A light dinner rich in protein.",
+    "instructions": "Steam the cod, serve with cooked broccoli.",
+    "totalCalories": 320,
+    "totalProtein": 30,
+    "totalCarbs": 10,
+    "totalFat": 16,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cod",
+        "quantityG": 150
+      },
+      {
+        "name": "Broccoli",
+        "quantityG": 150
+      },
+      {
+        "name": "Olive Oil",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Soup with Lentils",
+    "description": "A warm, light soup for a light dinner.",
+    "instructions": "Cook the lentils with carrot and celery.",
+    "totalCalories": 280,
+    "totalProtein": 14,
+    "totalCarbs": 42,
+    "totalFat": 4,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Lentils",
+        "quantityG": 150
+      },
+      {
+        "name": "Carrot",
+        "quantityG": 60
+      },
+      {
+        "name": "Celery",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Curd Cheese Salad with Tomato and Cucumber",
+    "description": "A very light, protein-rich dinner.",
+    "instructions": "Mix the curd cheese with chopped vegetables.",
+    "totalCalories": 220,
+    "totalProtein": 18,
+    "totalCarbs": 14,
+    "totalFat": 10,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "LOW_CARB"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Low-Fat Curd Cheese",
+        "quantityG": 150
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 80
+      },
+      {
+        "name": "Cucumber",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Tofu Stir-Fry with Vegetables",
+    "description": "Quickly stir-fried tofu with vegetables.",
+    "instructions": "Stir-fry the tofu and vegetables over high heat.",
+    "totalCalories": 380,
+    "totalProtein": 20,
+    "totalCarbs": 32,
+    "totalFat": 18,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Tofu",
+        "quantityG": 150
+      },
+      {
+        "name": "Broccoli",
+        "quantityG": 100
+      },
+      {
+        "name": "Red Bell Pepper",
+        "quantityG": 80
+      }
+    ]
+  },
+  {
+    "name": "Omelet with Vegetables for Dinner",
+    "description": "Light omelet with zucchini and cheese.",
+    "instructions": "Whisk the eggs with zucchini, fry the omelet.",
+    "totalCalories": 340,
+    "totalProtein": 24,
+    "totalCarbs": 10,
+    "totalFat": 22,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "VEGETARIAN",
+      "KETO"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantityG": 150
+      },
+      {
+        "name": "Zucchini",
+        "quantityG": 60
+      },
+      {
+        "name": "Edam Cheese",
+        "quantityG": 20
+      }
+    ]
+  },
+  {
+    "name": "Chicken with Cabbage Salad",
+    "description": "Light chicken with a fresh cabbage salad.",
+    "instructions": "Fry the chicken, serve with cabbage salad.",
+    "totalCalories": 380,
+    "totalProtein": 36,
+    "totalCarbs": 14,
+    "totalFat": 18,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 150
+      },
+      {
+        "name": "White Cabbage",
+        "quantityG": 100
+      },
+      {
+        "name": "Olive Oil",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Baked Salmon with Asparagus",
+    "description": "Salmon baked with asparagus, rich in healthy fats.",
+    "instructions": "Bake the salmon and asparagus in the oven with olive oil.",
+    "totalCalories": 480,
+    "totalProtein": 32,
+    "totalCarbs": 6,
+    "totalFat": 34,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "KETO",
+      "LOW_CARB",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon",
+        "quantityG": 150
+      },
+      {
+        "name": "Asparagus",
+        "quantityG": 100
+      },
+      {
+        "name": "Olive Oil",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Soup with Chickpeas",
+    "description": "A light soup enriched with chickpeas.",
+    "instructions": "Heat the soup, add cooked chickpeas.",
+    "totalCalories": 320,
+    "totalProtein": 14,
+    "totalCarbs": 48,
+    "totalFat": 6,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Vegetable Soup",
+        "quantityG": 250
+      },
+      {
+        "name": "Cooked Chickpeas",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Turkey with Roasted Vegetables",
+    "description": "Turkey with roasted pumpkin and carrot.",
+    "instructions": "Bake the turkey with vegetables in the oven.",
+    "totalCalories": 400,
+    "totalProtein": 34,
+    "totalCarbs": 24,
+    "totalFat": 18,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Turkey Fillet",
+        "quantityG": 150
+      },
+      {
+        "name": "Pumpkin",
+        "quantityG": 100
+      },
+      {
+        "name": "Carrot",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Cheese Salad with Olive Oil",
+    "description": "Fresh salad with cheese.",
+    "instructions": "Mix the lettuce, cucumber and cheese, season with olive oil.",
+    "totalCalories": 340,
+    "totalProtein": 14,
+    "totalCarbs": 18,
+    "totalFat": 24,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "LOW_CARB"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Lettuce",
+        "quantityG": 60
+      },
+      {
+        "name": "Cucumber",
+        "quantityG": 80
+      },
+      {
+        "name": "Edam Cheese",
+        "quantityG": 40
+      },
+      {
+        "name": "Olive Oil",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Risotto with Vegetables",
+    "description": "Creamy risotto with onion and parmesan.",
+    "instructions": "Cook the rice while gradually adding stock, stir in the parmesan.",
+    "totalCalories": 480,
+    "totalProtein": 12,
+    "totalCarbs": 68,
+    "totalFat": 16,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked White Rice",
+        "quantityG": 200
+      },
+      {
+        "name": "Parmesan",
+        "quantityG": 20
+      },
+      {
+        "name": "Red Onion",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Chicken Skewers with Vegetables",
+    "description": "Chicken skewers with bell pepper and onion.",
+    "instructions": "Thread the chicken and vegetables onto skewers, grill.",
+    "totalCalories": 420,
+    "totalProtein": 38,
+    "totalCarbs": 16,
+    "totalFat": 20,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 150
+      },
+      {
+        "name": "Red Bell Pepper",
+        "quantityG": 80
+      },
+      {
+        "name": "Red Onion",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Poached Cod with Potatoes",
+    "description": "Cooked cod with potatoes and olive oil.",
+    "instructions": "Cook the cod and potatoes, season with olive oil.",
+    "totalCalories": 460,
+    "totalProtein": 32,
+    "totalCarbs": 44,
+    "totalFat": 14,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cod",
+        "quantityG": 150
+      },
+      {
+        "name": "Boiled Potato",
+        "quantityG": 150
+      },
+      {
+        "name": "Olive Oil",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Vegetarian Chili with Beans",
+    "description": "Spicy chili with black beans and corn.",
+    "instructions": "Cook the beans, corn and tomato sauce together.",
+    "totalCalories": 380,
+    "totalProtein": 18,
+    "totalCarbs": 58,
+    "totalFat": 8,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Black Beans",
+        "quantityG": 200
+      },
+      {
+        "name": "Sweet Corn",
+        "quantityG": 80
+      },
+      {
+        "name": "Tomato Sauce",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Teriyaki Chicken with Rice",
+    "description": "Chicken in a sweet-and-savory sauce with rice.",
+    "instructions": "Fry the chicken, add the sauce, serve with rice.",
+    "totalCalories": 560,
+    "totalProtein": 36,
+    "totalCarbs": 64,
+    "totalFat": 14,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantityG": 150
+      },
+      {
+        "name": "Cooked White Rice",
+        "quantityG": 180
+      },
+      {
+        "name": "Soy Sauce",
+        "quantityG": 15
+      }
+    ]
+  },
+  {
+    "name": "Baked Zucchini with Cheese",
+    "description": "Baked zucchini with grated cheese.",
+    "instructions": "Layer the zucchini and cheese in a dish, bake in the oven.",
+    "totalCalories": 320,
+    "totalProtein": 18,
+    "totalCarbs": 16,
+    "totalFat": 20,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "LOW_CARB"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "quantityG": 200
+      },
+      {
+        "name": "Gouda Cheese",
+        "quantityG": 40
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Salmon Steak with Quinoa",
+    "description": "Baked salmon with quinoa and spinach.",
+    "instructions": "Bake the salmon, serve with quinoa and sautéed spinach.",
+    "totalCalories": 540,
+    "totalProtein": 34,
+    "totalCarbs": 38,
+    "totalFat": 24,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon",
+        "quantityG": 150
+      },
+      {
+        "name": "Cooked Quinoa",
+        "quantityG": 120
+      },
+      {
+        "name": "Spinach",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Roasted Turkey with Sweet Potato",
+    "description": "Turkey with roasted sweet potato.",
+    "instructions": "Bake the turkey and sweet potato, serve with green beans.",
+    "totalCalories": 460,
+    "totalProtein": 36,
+    "totalCarbs": 40,
+    "totalFat": 14,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Turkey Fillet",
+        "quantityG": 150
+      },
+      {
+        "name": "Sweet Potato",
+        "quantityG": 150
+      },
+      {
+        "name": "Green Beans",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Big Plate for Mass Gain - Dinner",
+    "description": "A hearty dinner for increasing calorie intake.",
+    "instructions": "Serve the steak with polenta and cheese.",
+    "totalCalories": 780,
+    "totalProtein": 42,
+    "totalCarbs": 68,
+    "totalFat": 32,
+    "mealTimes": [
+      "DINNER"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN"
+    ],
+    "ingredients": [
+      {
+        "name": "Beef Steak",
+        "quantityG": 180
+      },
+      {
+        "name": "Cooked Polenta",
+        "quantityG": 200
+      },
+      {
+        "name": "Gouda Cheese",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Apple with Peanut Butter",
+    "description": "Apple slices with peanut butter.",
+    "instructions": "Slice the apple, serve with peanut butter for dipping.",
+    "totalCalories": 220,
+    "totalProtein": 6,
+    "totalCarbs": 26,
+    "totalFat": 10,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "VEGAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Apple",
+        "quantityG": 150
+      },
+      {
+        "name": "Peanut Butter",
+        "quantityG": 20
+      }
+    ]
+  },
+  {
+    "name": "Greek Yogurt with Honey",
+    "description": "A quick and simple protein snack.",
+    "instructions": "Drizzle the yogurt with honey.",
+    "totalCalories": 160,
+    "totalProtein": 12,
+    "totalCarbs": 18,
+    "totalFat": 4,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Greek Yogurt",
+        "quantityG": 150
+      },
+      {
+        "name": "Honey",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Handful of Almonds",
+    "description": "A convenient snack rich in healthy fats.",
+    "instructions": "Serve the almonds as a quick bite.",
+    "totalCalories": 170,
+    "totalProtein": 6,
+    "totalCarbs": 6,
+    "totalFat": 15,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "KETO",
+      "LOW_CARB"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Almonds",
+        "quantityG": 28
+      }
+    ]
+  },
+  {
+    "name": "Protein Shake",
+    "description": "A quick shake to top up protein.",
+    "instructions": "Mix the protein powder with milk.",
+    "totalCalories": 180,
+    "totalProtein": 25,
+    "totalCarbs": 10,
+    "totalFat": 3,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Protein Powder",
+        "quantityG": 30
+      },
+      {
+        "name": "Semi-Skimmed Milk",
+        "quantityG": 200
+      }
+    ]
+  },
+  {
+    "name": "Banana",
+    "description": "A simple and convenient snack.",
+    "instructions": "Serve a fresh banana.",
+    "totalCalories": 89,
+    "totalProtein": 1,
+    "totalCarbs": 23,
+    "totalFat": 0.3,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Roasted Chickpeas",
+    "description": "Crispy roasted chickpeas, a source of plant protein.",
+    "instructions": "Serve the roasted chickpeas as a snack.",
+    "totalCalories": 140,
+    "totalProtein": 7,
+    "totalCarbs": 20,
+    "totalFat": 2,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Roasted Chickpeas",
+        "quantityG": 35
+      }
+    ]
+  },
+  {
+    "name": "Boiled Egg",
+    "description": "A quick source of protein.",
+    "instructions": "Serve a chilled boiled egg.",
+    "totalCalories": 78,
+    "totalProtein": 6,
+    "totalCarbs": 0.5,
+    "totalFat": 5.5,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "VEGETARIAN",
+      "KETO",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Boiled Egg",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Cheese and Whole Wheat Bread",
+    "description": "A simple savory snack.",
+    "instructions": "Serve the cheese with slices of bread.",
+    "totalCalories": 220,
+    "totalProtein": 10,
+    "totalCarbs": 20,
+    "totalFat": 11,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Edam Cheese",
+        "quantityG": 30
+      },
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 30
+      }
+    ]
+  },
+  {
+    "name": "Fruit Salad",
+    "description": "Mixed fresh fruit.",
+    "instructions": "Slice the fruit and mix together.",
+    "totalCalories": 140,
+    "totalProtein": 2,
+    "totalCarbs": 34,
+    "totalFat": 0.5,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Apple",
+        "quantityG": 60
+      },
+      {
+        "name": "Orange",
+        "quantityG": 60
+      },
+      {
+        "name": "Grapes",
+        "quantityG": 40
+      }
+    ]
+  },
+  {
+    "name": "Hummus with Carrot",
+    "description": "Hummus served with carrot sticks.",
+    "instructions": "Serve the hummus with sliced carrot.",
+    "totalCalories": 200,
+    "totalProtein": 7,
+    "totalCarbs": 18,
+    "totalFat": 12,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Hummus",
+        "quantityG": 60
+      },
+      {
+        "name": "Carrot",
+        "quantityG": 100
+      }
+    ]
+  },
+  {
+    "name": "Small Avocado Toast",
+    "description": "A smaller portion of avocado toast for a snack.",
+    "instructions": "Spread the avocado onto the toast.",
+    "totalCalories": 250,
+    "totalProtein": 6,
+    "totalCarbs": 24,
+    "totalFat": 15,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Bread",
+        "quantityG": 30
+      },
+      {
+        "name": "Avocado",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Kefir",
+    "description": "A refreshing fermented milk drink.",
+    "instructions": "Serve chilled kefir.",
+    "totalCalories": 82,
+    "totalProtein": 6.6,
+    "totalCarbs": 9.6,
+    "totalFat": 2,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Kefir",
+        "quantityG": 200
+      }
+    ]
+  },
+  {
+    "name": "Dark Chocolate and Walnuts",
+    "description": "A small, sweet and nourishing bite.",
+    "instructions": "Serve a piece of chocolate with walnuts.",
+    "totalCalories": 280,
+    "totalProtein": 7,
+    "totalCarbs": 22,
+    "totalFat": 20,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "KETO"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Dark Chocolate 70%",
+        "quantityG": 25
+      },
+      {
+        "name": "Walnuts",
+        "quantityG": 20
+      }
+    ]
+  },
+  {
+    "name": "Skyr with Blueberries",
+    "description": "Icelandic yogurt with blueberries.",
+    "instructions": "Mix the skyr with blueberries.",
+    "totalCalories": 150,
+    "totalProtein": 14,
+    "totalCarbs": 16,
+    "totalFat": 1,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Skyr",
+        "quantityG": 150
+      },
+      {
+        "name": "Blueberry",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Muesli with Honey",
+    "description": "A crunchy muesli bite.",
+    "instructions": "Serve the muesli with a little honey.",
+    "totalCalories": 190,
+    "totalProtein": 4,
+    "totalCarbs": 30,
+    "totalFat": 6,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Muesli",
+        "quantityG": 40
+      },
+      {
+        "name": "Honey",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Dried Apricots and Almonds",
+    "description": "A combination of dried fruit and nuts.",
+    "instructions": "Serve the apricots and almonds together.",
+    "totalCalories": 210,
+    "totalProtein": 5,
+    "totalCarbs": 28,
+    "totalFat": 9,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Apricot",
+        "quantityG": 60
+      },
+      {
+        "name": "Almonds",
+        "quantityG": 15
+      }
+    ]
+  },
+  {
+    "name": "Boiled Eggs with Tomato",
+    "description": "Eggs served with cherry tomatoes.",
+    "instructions": "Halve the boiled eggs, serve with tomato.",
+    "totalCalories": 160,
+    "totalProtein": 13,
+    "totalCarbs": 4,
+    "totalFat": 10,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "LOW_CARB",
+      "VEGETARIAN",
+      "GLUTEN_FREE"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Boiled Egg",
+        "quantityG": 100
+      },
+      {
+        "name": "Tomato",
+        "quantityG": 50
+      }
+    ]
+  },
+  {
+    "name": "Protein Bar",
+    "description": "Homemade protein bar.",
+    "instructions": "Mix the ingredients and shape into a bar.",
+    "totalCalories": 230,
+    "totalProtein": 14,
+    "totalCarbs": 20,
+    "totalFat": 10,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Peanut Butter",
+        "quantityG": 15
+      },
+      {
+        "name": "Protein Powder",
+        "quantityG": 20
+      },
+      {
+        "name": "Dark Chocolate 70%",
+        "quantityG": 10
+      }
+    ]
+  },
+  {
+    "name": "Cottage Cheese with Pineapple",
+    "description": "Fresh cheese with pineapple chunks.",
+    "instructions": "Mix cottage cheese with pineapple.",
+    "totalCalories": 150,
+    "totalProtein": 13,
+    "totalCarbs": 16,
+    "totalFat": 3,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGETARIAN",
+      "HIGH_PROTEIN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Low-Fat Curd Cheese",
+        "quantityG": 100
+      },
+      {
+        "name": "Pineapple",
+        "quantityG": 60
+      }
+    ]
+  },
+  {
+    "name": "Rice Cakes with Jam",
+    "description": "A light, crunchy bite.",
+    "instructions": "Spread the rice cakes with jam.",
+    "totalCalories": 130,
+    "totalProtein": 2,
+    "totalCarbs": 26,
+    "totalFat": 1,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "VEGAN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_LOSS"
+    ],
+    "ingredients": [
+      {
+        "name": "Rice Cakes",
+        "quantityG": 20
+      },
+      {
+        "name": "Jam",
+        "quantityG": 15
+      }
+    ]
+  },
+  {
+    "name": "Protein Shake with Banana and Peanut Butter",
+    "description": "A more substantial shake for gaining mass.",
+    "instructions": "Blend all the ingredients together.",
+    "totalCalories": 480,
+    "totalProtein": 28,
+    "totalCarbs": 45,
+    "totalFat": 18,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "HIGH_PROTEIN",
+      "VEGETARIAN"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "Protein Powder",
+        "quantityG": 30
+      },
+      {
+        "name": "Banana",
+        "quantityG": 120
+      },
+      {
+        "name": "Peanut Butter",
+        "quantityG": 20
+      },
+      {
+        "name": "Whole Milk",
+        "quantityG": 200
+      }
+    ]
+  },
+  {
+    "name": "Mini Tuna Sandwich",
+    "description": "A smaller sandwich for extra calorie intake.",
+    "instructions": "Spread the bread with mayonnaise, add the tuna.",
+    "totalCalories": 500,
+    "totalProtein": 26,
+    "totalCarbs": 42,
+    "totalFat": 22,
+    "mealTimes": [
+      "SNACK"
+    ],
+    "dietTypes": [
+      "BALANCED"
+    ],
+    "healthGoals": [
+      "WEIGHT_GAIN",
+      "HEALTHY_LIFESTYLE"
+    ],
+    "ingredients": [
+      {
+        "name": "White Bread",
+        "quantityG": 60
+      },
+      {
+        "name": "Tuna",
+        "quantityG": 80
+      },
+      {
+        "name": "Mayonnaise",
+        "quantityG": 15
+      }
+    ]
+  }
+]
